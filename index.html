@@ -1,0 +1,119 @@
+<!-- index.html - COMPLETE UPDATED with Balloons -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Year 2026 Surprise</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Opening Screen -->
+    <div id="opening" class="screen active">
+        <div class="glow-container">
+            <div class="glow-text">SURPRISE!</div>
+            <button id="openBtn" class="open-btn">OPEN</button>
+        </div>
+    </div>
+
+    <!-- Emotional Clean-Up Screen -->
+    <div id="cleanup" class="screen">
+        <div class="floating-words">
+            <div class="float-word">STRESS</div>
+            <div class="float-word">SELF DOUBT</div>
+            <div class="float-word">SAD</div>
+            <div class="float-word">DEPRESSED</div>
+            <div class="float-word">OVERTHINKING</div>
+        </div>
+        <div id="cleanupMsg" class="cleanup-message hidden">
+            <div>Ye sab tum apne upar bahut kar chuki ho...</div>
+            <div>Ab thoda sa inhe side rakho </div>
+        </div>
+        <button id="bookletBtn" class="booklet-btn hidden">Open Booklet </button>
+    </div>
+
+    <!-- Booklet Screen -->
+    <div id="booklet" class="screen">
+        <!-- Mini Music Player - Top Right Corner -->
+        <div id="musicPlayer" class="music-player">
+            <button id="playPause" class="play-btn"></button>
+        </div>
+
+        <!-- Book Container -->
+        <div class="book-container">
+            <div class="book">
+                <!-- Page 1: Friendship Letter -->
+                <div class="page active" data-page="1">
+                    <div class="page-content letter">
+                        <h1 class="handwritten">Hey Meri Bestie </h1>
+                        <p>Tu jaanti hai na, tu mere liye kitni important hai? Har din tu ladti hai apne doubts se, overthink karti hai... but tu usse bhi strong hai jo tu sochti hai.</p>
+                        <p>Main hamesha proud feel karta hun tere har chhote step pe. Tu mera sabse bada support hai, aur main tera. Ye saal hum saath mein aur mazze karenge!</p>
+                        <p class="signature">Tera Best Friend </p>
+                    </div>
+                </div>
+
+                <!-- Page 2: Past Year + New Year -->
+                <div class="page" data-page="2">
+                    <div class="page-content reflection">
+                        <h1 class="handwritten">2025 Reflections</h1>
+                        <p>Is saal bohot struggles aaye the... self doubt, late night overthinking, par tu har baar uthi khadi hui. Ye teri asli taakat hai!</p>
+                        <p>2026 mein nayi shuruaat karte hain. Kam soch, zyada jee. Hum saath mein har challenge ko hara denge! Happy New Year 2026 meri champion! </p>
+                    </div>
+                </div>
+
+                <!-- Page 3: Memories Gallery -->
+                <div class="page" data-page="3">
+                    <div class="page-content gallery">
+                        <h1 class="handwritten">Hamare Memories 2025 </h1>
+                        <div id="photoGallery" class="photo-slider"></div>
+                    </div>
+                </div>
+
+                <!-- Page 4: Friendship Story -->
+                <div class="page" data-page="4">
+                    <div class="page-content story">
+                        <h1 class="handwritten">Hamari Story </h1>
+                        <div id="typewriter" class="typewriter"></div>
+                    </div>
+                </div>
+
+                <!-- Page 5: Surprise -->
+                <div class="page" data-page="5">
+                    <div class="page-content surprise">
+                        <h1 class="handwritten">SURPRISE TIME! </h1>
+                        <button id="surpriseBtn" class="surprise-btn">TAP FOR SURPRISE </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation Buttons - Bottom -->
+        <div class="nav-buttons">
+            <button id="prevBtn" class="nav-btn"> Previous</button>
+            <button id="nextBtn" class="nav-btn">Next </button>
+        </div>
+    </div>
+
+    <!-- Surprise Screen - ENHANCED with Balloons -->
+    <div id="surprise" class="screen">
+        <!-- Balloons Canvas -->
+        <canvas id="balloonsCanvas"></canvas>
+        <!-- Fireworks Canvas -->
+        <canvas id="fireworksCanvas"></canvas>
+        <!-- Confetti Canvas -->
+        <canvas id="confettiCanvas"></canvas>
+        
+        <div class="surprise-text">
+            <div class="ny-text">HAPPY NEW YEAR 2026 </div>
+            <div class="subtext">Nayi shuruaat, nayi ummeedein! Tu deserve karti hai ye sab! </div>
+        </div>
+    </div>
+
+    <audio id="bgMusic" preload="auto" loop>
+        <source src="song1.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
